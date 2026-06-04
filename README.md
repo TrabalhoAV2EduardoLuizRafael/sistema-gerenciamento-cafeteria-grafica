@@ -1,2 +1,2 @@
 # sistema-gerenciamento-lanhouse
-Sistema de gerenciamento de gráfica e cafeteria para trabalho da faculdade
+Sistema de gerenciamento de Lan House para trabalho da faculdade
